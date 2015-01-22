@@ -1,5 +1,6 @@
 **Schematica**
 * [[Home]]
+* [[Frequently Asked Questions]]
 * [[Configuration]]
 * **GUI**
   * [[Saving schematic files]]
