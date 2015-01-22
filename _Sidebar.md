@@ -5,3 +5,4 @@
   * [[Saving schematic files]]
   * [[Loading schematic files]]
   * [[Controlling a loaded schematic]]
+* [[Simple Block Codes]]
