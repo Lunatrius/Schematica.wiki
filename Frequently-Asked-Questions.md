@@ -4,7 +4,7 @@ You have downloaded the wrong file. You have to download the file that has `-uni
 ### java.lang.IllegalAccessError: tried to access method ... from class ...
 There are a few options.
 
-1. You might be using an outdated Forge version. Update to at least **1185**.
+1. You might be using an outdated Forge version. Update to at least **1185** (or preferably recommended/latest).
 2. Your mod file has the **wrong file extension**. Sometimes some browsers download mods files and randomly append `.zip` to the original filename, resulting in a `.jar.zip` extension. The filename **must** end in `.jar` only!
 3. Magic Launcher. FML only reads the FMLAT attribute from files inside the `mods` folder or mods passed in through the `--mods` argument. Either move the mod into the `mods` folder or switch to a different launcher.
 
