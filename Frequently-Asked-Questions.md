@@ -5,7 +5,8 @@ You have downloaded the wrong file. You have to download the file that has `-uni
 There are a few options.
 
 1. [1.7.10] You might be using an outdated Forge version. Update to at least **1185** (preferably recommended/latest).
-2. Your mod file has the **wrong file extension**. Sometimes some browsers download mods files and randomly append `.zip` to the original filename, resulting in a `.jar.zip` extension. The filename **must** end in `.jar` only!
+2. Your mod file has the **wrong file extension**. Sometimes some browsers download mods files and randomly append `.zip` to the original filename, resulting in a `.jar.zip` extension. The filename **must** end in `.jar` only!<br/>
+Note: you can use **[this](https://mods.io/mods/1122)** mod to automatically fix the files.
 3. Magic Launcher. FML only reads the FMLAT attribute from files inside the `mods` folder or mods passed in through the `--mods` argument. Either move the mod into the `mods` folder or switch to a different launcher.
 
 ### java.lang.ClassCastException: net.minecraft.nbt.NBTTagString cannot be cast to net.minecraft.nbt.NBTTagShort
