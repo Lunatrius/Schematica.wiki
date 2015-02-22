@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Frequently Asked Questions]]
 * [[Configuration]]
-* **GUI**
+* [[GUI]]
   * [[Saving schematic files]]
   * [[Loading schematic files]]
   * [[Controlling a loaded schematic]]
