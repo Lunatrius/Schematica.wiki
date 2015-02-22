@@ -1,0 +1,1 @@
+All the GUIs can be accessed through key bindings (defaults listed [here](Configuration)) or in some cases through another GUI (the *Materials* GUI can be accessed from the *[Control loaded schematic](Controlling-a-loaded-schematic)* GUI).
