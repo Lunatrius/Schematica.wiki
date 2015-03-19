@@ -19,7 +19,8 @@ Happens on AMD/ATI graphics cards due to a bug in the drivers. Updating your dri
 * Turn on VBOs in the options.
 
 ### Where can I find/share schematics?
-<http://www.mcschematics.com/>
+* <http://www.mcschematics.com/>
+* <http://www.planetminecraft.com/resources/projects/any/?share=schematic>
 
 ### When will you update for X.Y.Z?
 1. When [MinecraftForge](http://files.minecraftforge.net/) for X.Y.Z is out.
