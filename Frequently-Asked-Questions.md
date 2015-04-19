@@ -18,6 +18,9 @@ Happens on AMD/ATI graphics cards due to a bug in the drivers. Updating your dri
 * Reduce the global render distance in the options.
 * Turn on VBOs in the options.
 
+### [1.8+] The printer keep misplacing blocks!
+This happens because you have turned off the "Place Adjacent Only" option. Forge fixed a vanilla bug, causing inconsistencies between Forge and vanilla, which is why this will work on vanilla servers, but not on Forge servers and SP. The only fix is to **enable "Place Adjacent Only"**.
+
 ### Where can I find/share schematics?
 * <http://www.mcschematics.com/>
 * <http://www.planetminecraft.com/resources/projects/any/?share=schematic>
