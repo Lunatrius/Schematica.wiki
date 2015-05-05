@@ -1,6 +1,6 @@
 [[img/save.png]]
 
-To save a schematic file you'll first have to define a region. The easiest way to define a region is to use the GUI that you can see above. Clicking either of the red or blue point buttons will bring that specific point to the player, aligned diagonally at the feet level. To make the points visible click the `OFF` button in the bottom right corner of the screen.
+To save a schematic file you'll first have to define a region. The easiest way to define a region is to use the GUI that you can see above. Clicking either of the red or blue point buttons will bring that specific point to the player, aligned diagonally at the feet level. Points can be made visible by clicking the `OFF` button in the bottom right corner of the screen.
 
 To fine tune the location of the points you can use the controls bellow the buttons. If you know the exact coordinates you may even input those directly into the controls.
 
