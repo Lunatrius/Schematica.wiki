@@ -20,3 +20,5 @@ The layer control allows you to switch between layer and complete mode. When in 
 [[img/control-material.png]]
 
 by clicking the `Materials` button a new GUI will pop up that will show all the required materials to build the currently loaded schematic. If you're in layer mode only the blocks on the currently selected layer will be displayed.
+
+In 1.8 the ability to sort and export the material list was added. The list is exported into the `.minecraft/dumps/` directory.
