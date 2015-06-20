@@ -8,6 +8,7 @@ There are a few options.
 2. Your mod file has the **wrong file extension**. Sometimes some browsers download mods files and randomly append `.zip` to the original filename, resulting in a `.jar.zip` extension. The filename **must** end in `.jar` only!<br/>
 Note: you can use **[this](https://mods.io/mods/1122)** mod to automatically fix the files.
 3. Magic Launcher. FML only reads the FMLAT attribute from files inside the `mods` folder or mods passed in through the `--mods` argument. Either move the mod into the `mods` folder or switch to a different launcher.
+4. You extracted the jar file. Re-download the mod and drop it into the mods folder **without extracting it**.
 
 ### java.lang.ClassCastException: net.minecraft.nbt.NBTTagString cannot be cast to net.minecraft.nbt.NBTTagShort
 The schematic you're trying to use has been saved in Minecraft 1.7+ and can't be loaded in Minecraft 1.6.4 or earlier.
