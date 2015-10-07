@@ -13,6 +13,9 @@ Note: you can use **[this](https://mods.io/mods/1122)** mod to automatically fix
 ### java.lang.ClassCastException: net.minecraft.nbt.NBTTagString cannot be cast to net.minecraft.nbt.NBTTagShort
 The schematic you're trying to use has been saved in Minecraft 1.7+ and can't be loaded in Minecraft 1.6.4 or earlier.
 
+### [1.8+] My loaded schematic doesn't display blocks!
+Try removing render related mods (Optifine, shaders etc) and/or try turning VBOs on or off.
+
 ### [1.8+] My loaded schematic looks weird!
 Happens on AMD/ATI graphics cards due to a bug in the drivers. Updating your drivers might fix the issue, otherwise try the following solutions:
 * Reduce the schematic render distance in the Schematica config.
