@@ -15,7 +15,7 @@ Replaces all blocks matching `pattern` with the `replacement` block.
 
 #### `pattern` and `replacement` format
 ```
-\<block_name\>[\<property1\>=\<value1\>,\<property2\>=\<value2\>,\<property3\>=\<value3\>,...]
+<block_name>[<property1>=<value1>,<property2>=<value2>,<property3>=<value3>,...]
 ```
 
 The `block_name` is mandatory for both types, while the properties are *optional*.
